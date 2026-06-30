@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Energy Management | SmartCityX</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="energy.css">
+
+</head>
+
+<body>
+
+<!-- ==========================
+SIDEBAR
+========================== -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-city"></i>
+
+<h2>SmartCityX</h2>
+
+</div>
+
+<ul>
+
+<li><a href="dashboard.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a></li>
+
+<li><a href="traffic.html"><i class="fa-solid fa-road"></i> Traffic</a></li>
+
+<li><a href="water.html"><i class="fa-solid fa-droplet"></i> Water</a></li>
+
+<li class="active"><a href="energy.html"><i class="fa-solid fa-bolt"></i> Energy</a></li>
+
+<li><a href="environment.html"><i class="fa-solid fa-leaf"></i> Environment</a></li>
+
+<li><a href="emergency.html"><i class="fa-solid fa-triangle-exclamation"></i> Emergency</a></li>
+
+<li><a href="citizen.html"><i class="fa-solid fa-users"></i> Citizen</a></li>
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+
+</ul>
+
+</div>
+
+<!-- ==========================
+MAIN
+========================== -->
+
+<div class="main">
+
+<div class="topbar">
+
+<h1>⚡ Smart Energy Management</h1>
+
+<div class="top-right">
+
+<div id="clock">00:00:00</div>
+
+<div class="status">🟢 Live</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+WELCOME
+========================== -->
+
+<section class="welcome">
+
+<div>
+
+<h2>AI Energy Monitoring Center</h2>
+
+<p>
+
+Monitor renewable energy production,
+electricity consumption,
+power grid health and smart meters
+using AI-powered analytics.
+
+</p>
+
+</div>
+
+<div class="ai-box">
+
+<h3>🤖 AI Energy Assistant</h3>
+
+<p id="energyAI">
+
+Solar generation increased by 18%.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================
+ENERGY CARDS
+========================== -->
+
+<section class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-solar-panel"></i>
+
+<h3>Solar Energy</h3>
+
+<h2>82%</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-wind"></i>
+
+<h3>Wind Energy</h3>
+
+<h2>67%</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-bolt"></i>
+
+<h3>Power Usage</h3>
+
+<h2>640 MW</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-plug-circle-check"></i>
+
+<h3>Grid Health</h3>
+
+<h2>98%</h2>
+
+</div>
+
+</section>
+
+<!-- ==========================
+POWER ZONES
+========================== -->
+
+<section class="zone-section">
+
+<h2>⚡ Power Distribution</h2>
+
+<div class="zone-grid">
+
+<div class="zone-card">
+
+<h3>North Zone</h3>
+
+<div class="level green">Stable</div>
+
+<p>Load : 94%</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>South Zone</h3>
+
+<div class="level yellow">Moderate</div>
+
+<p>Load : 82%</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>East Zone</h3>
+
+<div class="level green">Excellent</div>
+
+<p>Load : 97%</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>West Zone</h3>
+
+<div class="level red">High Usage</div>
+
+<p>Load : 99%</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+ANALYTICS
+========================== -->
+
+<section class="analytics">
+
+<h2>📊 Energy Analytics</h2>
+
+<div class="analytics-grid">
+
+<div class="chart-card">
+
+<h3>Solar Efficiency</h3>
+
+<div class="progress">
+
+<div class="progress-bar solar" style="width:82%;">
+
+82%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Wind Production</h3>
+
+<div class="progress">
+
+<div class="progress-bar wind" style="width:67%;">
+
+67%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Grid Health</h3>
+
+<div class="progress">
+
+<div class="progress-bar grid" style="width:98%;">
+
+98%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Energy Saving</h3>
+
+<div class="progress">
+
+<div class="progress-bar save" style="width:91%;">
+
+91%
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+ALERTS
+========================== -->
+
+<section class="alerts">
+
+<h2>🚨 Energy Alerts</h2>
+
+<div class="alert-card">
+
+<h3>High Consumption</h3>
+
+<p>Industrial Area exceeded power limit.</p>
+
+</div>
+
+<div class="alert-card">
+
+<h3>Solar Update</h3>
+
+<p>Solar plant generated 18% extra energy today.</p>
+
+</div>
+
+</section>
+
+<!-- ==========================
+AI RECOMMENDATION
+========================== -->
+
+<section class="recommendation">
+
+<h2>🤖 AI Suggestions</h2>
+
+<div class="recommend-box">
+
+<ul>
+
+<li>Increase solar utilization during daytime.</li>
+
+<li>Reduce industrial peak-hour consumption.</li>
+
+<li>Store excess renewable energy.</li>
+
+<li>Upgrade transformers in West Zone.</li>
+
+<li>Encourage residential smart meters.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ==========================
+RECENT ACTIVITY
+========================== -->
+
+<section class="activity">
+
+<h2>📋 Recent Activity</h2>
+
+<table>
+
+<tr>
+
+<th>Time</th>
+
+<th>Location</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>08:15 AM</td>
+
+<td>Solar Plant</td>
+
+<td>Power Increased</td>
+
+</tr>
+
+<tr>
+
+<td>09:30 AM</td>
+
+<td>Industrial Area</td>
+
+<td>Peak Usage</td>
+
+</tr>
+
+<tr>
+
+<td>10:45 AM</td>
+
+<td>North Zone</td>
+
+<td>Grid Stable</td>
+
+</tr>
+
+<tr>
+
+<td>11:20 AM</td>
+
+<td>Wind Farm</td>
+
+<td>Wind Speed Increased</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<footer>
+
+<h3>SmartCityX</h3>
+
+<p>AI Powered Smart Energy Management System</p>
+
+</footer>
+
+</div>
+
+<script src="energy.js"></script>
+
+</body>
+
+</html>

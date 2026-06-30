@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Water Management | SmartCityX</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="water.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+SIDEBAR
+=========================== -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-city"></i>
+
+<h2>SmartCityX</h2>
+
+</div>
+
+<ul>
+
+<li><a href="dashboard.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a></li>
+
+<li><a href="traffic.html"><i class="fa-solid fa-road"></i> Traffic</a></li>
+
+<li class="active"><a href="water.html"><i class="fa-solid fa-droplet"></i> Water</a></li>
+
+<li><a href="energy.html"><i class="fa-solid fa-bolt"></i> Energy</a></li>
+
+<li><a href="environment.html"><i class="fa-solid fa-leaf"></i> Environment</a></li>
+
+<li><a href="emergency.html"><i class="fa-solid fa-triangle-exclamation"></i> Emergency</a></li>
+
+<li><a href="citizen.html"><i class="fa-solid fa-users"></i> Citizen</a></li>
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+
+</ul>
+
+</div>
+
+<!-- ===========================
+MAIN
+=========================== -->
+
+<div class="main">
+
+<div class="topbar">
+
+<h1>💧 Smart Water Management</h1>
+
+<div class="top-right">
+
+<div id="clock">00:00:00</div>
+
+<div class="status">🟢 Live</div>
+
+</div>
+
+</div>
+
+<!-- ===========================
+WELCOME
+=========================== -->
+
+<section class="welcome">
+
+<div>
+
+<h2>Water Monitoring Center</h2>
+
+<p>
+
+Monitor water tank levels, pipeline health,
+consumption and leakage using AI.
+
+</p>
+
+</div>
+
+<div class="ai-box">
+
+<h3>🤖 AI Water Assistant</h3>
+
+<p id="waterAI">
+
+Water supply is normal in all zones.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ===========================
+WATER CARDS
+=========================== -->
+
+<section class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-droplet"></i>
+
+<h3>Water Storage</h3>
+
+<h2>92%</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-faucet-drip"></i>
+
+<h3>Daily Usage</h3>
+
+<h2>640 KL</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-water"></i>
+
+<h3>Reservoirs</h3>
+
+<h2>18</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+<h3>Leakages</h3>
+
+<h2>03</h2>
+
+</div>
+
+</section>
+
+<!-- ===========================
+ZONE STATUS
+=========================== -->
+
+<section class="zone-section">
+
+<h2>💧 Water Supply Status</h2>
+
+<div class="zone-grid">
+
+<div class="zone-card">
+
+<h3>North Zone</h3>
+
+<div class="level green">Excellent</div>
+
+<p>Tank Level : 95%</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>South Zone</h3>
+
+<div class="level yellow">Normal</div>
+
+<p>Tank Level : 82%</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>East Zone</h3>
+
+<div class="level green">Good</div>
+
+<p>Tank Level : 91%</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>West Zone</h3>
+
+<div class="level red">Low</div>
+
+<p>Tank Level : 58%</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+ANALYTICS
+=========================== -->
+
+<section class="analytics">
+
+<h2>📊 Water Analytics</h2>
+
+<div class="analytics-grid">
+
+<div class="chart-card">
+
+<h3>Storage Level</h3>
+
+<div class="progress">
+
+<div class="progress-bar water" style="width:92%;">
+
+92%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Supply Efficiency</h3>
+
+<div class="progress">
+
+<div class="progress-bar supply" style="width:88%;">
+
+88%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Leak Detection</h3>
+
+<div class="progress">
+
+<div class="progress-bar leak" style="width:97%;">
+
+97%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Water Quality</h3>
+
+<div class="progress">
+
+<div class="progress-bar quality" style="width:95%;">
+
+95%
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+ALERTS
+=========================== -->
+
+<section class="alerts">
+
+<h2>🚨 Water Alerts</h2>
+
+<div class="alert-card">
+
+<h3>Pipeline Leak</h3>
+
+<p>Minor leakage detected in West Zone.</p>
+
+</div>
+
+<div class="alert-card">
+
+<h3>Reservoir Update</h3>
+
+<p>North Reservoir reached 95% capacity.</p>
+
+</div>
+
+</section>
+
+<!-- ===========================
+AI RECOMMENDATION
+=========================== -->
+
+<section class="recommendation">
+
+<h2>🤖 AI Recommendations</h2>
+
+<div class="recommend-box">
+
+<ul>
+
+<li>Repair leakage in West Zone.</li>
+
+<li>Increase supply to Industrial Area.</li>
+
+<li>Reduce water wastage during peak hours.</li>
+
+<li>Maintain reservoir cleaning schedule.</li>
+
+<li>Promote rainwater harvesting.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ===========================
+ACTIVITY
+=========================== -->
+
+<section class="activity">
+
+<h2>📋 Recent Activity</h2>
+
+<table>
+
+<tr>
+
+<th>Time</th>
+
+<th>Location</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>08:30 AM</td>
+
+<td>North Zone</td>
+
+<td>Tank Filled</td>
+
+</tr>
+
+<tr>
+
+<td>09:15 AM</td>
+
+<td>West Zone</td>
+
+<td>Leak Detected</td>
+
+</tr>
+
+<tr>
+
+<td>10:00 AM</td>
+
+<td>South Zone</td>
+
+<td>Water Supply Normal</td>
+
+</tr>
+
+<tr>
+
+<td>10:45 AM</td>
+
+<td>East Zone</td>
+
+<td>Quality Checked</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<footer>
+
+<h3>SmartCityX</h3>
+
+<p>AI Powered Water Management System</p>
+
+</footer>
+
+</div>
+
+<script src="water.js"></script>
+
+</body>
+
+</html>

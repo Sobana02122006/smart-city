@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Environment Monitoring | SmartCityX</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="environment.css">
+
+</head>
+
+<body>
+
+<!-- ==========================
+SIDEBAR
+========================== -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-city"></i>
+
+<h2>SmartCityX</h2>
+
+</div>
+
+<ul>
+
+<li><a href="dashboard.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a></li>
+
+<li><a href="traffic.html"><i class="fa-solid fa-road"></i> Traffic</a></li>
+
+<li><a href="water.html"><i class="fa-solid fa-droplet"></i> Water</a></li>
+
+<li><a href="energy.html"><i class="fa-solid fa-bolt"></i> Energy</a></li>
+
+<li class="active"><a href="environment.html"><i class="fa-solid fa-leaf"></i> Environment</a></li>
+
+<li><a href="emergency.html"><i class="fa-solid fa-triangle-exclamation"></i> Emergency</a></li>
+
+<li><a href="citizen.html"><i class="fa-solid fa-users"></i> Citizen</a></li>
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+
+</ul>
+
+</div>
+
+<!-- ==========================
+MAIN
+========================== -->
+
+<div class="main">
+
+<div class="topbar">
+
+<h1>🌿 Smart Environment Monitoring</h1>
+
+<div class="top-right">
+
+<div id="clock">00:00:00</div>
+
+<div class="status">🟢 Live</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+WELCOME
+========================== -->
+
+<section class="welcome">
+
+<div>
+
+<h2>AI Environment Control Center</h2>
+
+<p>
+
+Monitor Air Quality Index (AQI),
+temperature, humidity,
+green coverage and pollution
+using intelligent AI analytics.
+
+</p>
+
+</div>
+
+<div class="ai-box">
+
+<h3>🤖 AI Environment Assistant</h3>
+
+<p id="environmentAI">
+
+Air Quality is Good across all zones.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================
+CARDS
+========================== -->
+
+<section class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-wind"></i>
+
+<h3>Air Quality</h3>
+
+<h2>92 AQI</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-temperature-half"></i>
+
+<h3>Temperature</h3>
+
+<h2>29°C</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-cloud-rain"></i>
+
+<h3>Humidity</h3>
+
+<h2>74%</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-tree"></i>
+
+<h3>Green Cover</h3>
+
+<h2>86%</h2>
+
+</div>
+
+</section>
+
+<!-- ==========================
+ZONE STATUS
+========================== -->
+
+<section class="zone-section">
+
+<h2>🌳 Environment Status</h2>
+
+<div class="zone-grid">
+
+<div class="zone-card">
+
+<h3>North Zone</h3>
+
+<div class="level green">Excellent</div>
+
+<p>AQI : 42</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>South Zone</h3>
+
+<div class="level yellow">Moderate</div>
+
+<p>AQI : 75</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>East Zone</h3>
+
+<div class="level green">Good</div>
+
+<p>AQI : 48</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>West Zone</h3>
+
+<div class="level red">Poor</div>
+
+<p>AQI : 126</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+ANALYTICS
+========================== -->
+
+<section class="analytics">
+
+<h2>📊 Environmental Analytics</h2>
+
+<div class="analytics-grid">
+
+<div class="chart-card">
+
+<h3>Air Quality</h3>
+
+<div class="progress">
+
+<div class="progress-bar air" style="width:92%;">
+
+92%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Green Coverage</h3>
+
+<div class="progress">
+
+<div class="progress-bar greenbar" style="width:86%;">
+
+86%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Humidity</h3>
+
+<div class="progress">
+
+<div class="progress-bar humidity" style="width:74%;">
+
+74%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Pollution Control</h3>
+
+<div class="progress">
+
+<div class="progress-bar pollution" style="width:89%;">
+
+89%
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+ALERTS
+========================== -->
+
+<section class="alerts">
+
+<h2>🚨 Environment Alerts</h2>
+
+<div class="alert-card">
+
+<h3>High AQI</h3>
+
+<p>West Zone AQI crossed safe limit.</p>
+
+</div>
+
+<div class="alert-card">
+
+<h3>Weather Update</h3>
+
+<p>Light rainfall expected this evening.</p>
+
+</div>
+
+</section>
+
+<!-- ==========================
+AI RECOMMENDATION
+========================== -->
+
+<section class="recommendation">
+
+<h2>🤖 AI Recommendations</h2>
+
+<div class="recommend-box">
+
+<ul>
+
+<li>Increase tree plantation in West Zone.</li>
+
+<li>Reduce industrial emissions.</li>
+
+<li>Promote electric public transport.</li>
+
+<li>Improve waste recycling efficiency.</li>
+
+<li>Install additional air quality sensors.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ==========================
+ACTIVITY
+========================== -->
+
+<section class="activity">
+
+<h2>📋 Recent Activity</h2>
+
+<table>
+
+<tr>
+
+<th>Time</th>
+
+<th>Location</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>08:10 AM</td>
+
+<td>North Zone</td>
+
+<td>Air Quality Improved</td>
+
+</tr>
+
+<tr>
+
+<td>09:30 AM</td>
+
+<td>West Zone</td>
+
+<td>High AQI Alert</td>
+
+</tr>
+
+<tr>
+
+<td>10:15 AM</td>
+
+<td>City Park</td>
+
+<td>Tree Plantation</td>
+
+</tr>
+
+<tr>
+
+<td>11:05 AM</td>
+
+<td>East Zone</td>
+
+<td>Rain Forecast</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<footer>
+
+<h3>SmartCityX</h3>
+
+<p>AI Powered Environment Monitoring System</p>
+
+</footer>
+
+</div>
+
+<script src="environment.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Traffic Monitoring | SmartCityX</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@500;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet"
+href="traffic.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+SIDEBAR
+=========================== -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-city"></i>
+
+<h2>SmartCityX</h2>
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="traffic.html">
+
+<i class="fa-solid fa-road"></i>
+
+Traffic
+
+</a>
+
+</li>
+
+<li>
+
+<a href="water.html">
+
+<i class="fa-solid fa-droplet"></i>
+
+Water
+
+</a>
+
+</li>
+
+<li>
+
+<a href="energy.html">
+
+<i class="fa-solid fa-bolt"></i>
+
+Energy
+
+</a>
+
+</li>
+
+<li>
+
+<a href="environment.html">
+
+<i class="fa-solid fa-leaf"></i>
+
+Environment
+
+</a>
+
+</li>
+
+<li>
+
+<a href="emergency.html">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+Emergency
+
+</a>
+
+</li>
+
+<li>
+
+<a href="citizen.html">
+
+<i class="fa-solid fa-users"></i>
+
+Citizen
+
+</a>
+
+</li>
+
+<li>
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+Home
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+<!-- ===========================
+MAIN
+=========================== -->
+
+<div class="main">
+
+<div class="topbar">
+
+<h1>
+
+🚦 Smart Traffic Monitoring
+
+</h1>
+
+<div class="top-right">
+
+<div id="clock">
+
+00:00:00
+
+</div>
+
+<div class="status">
+
+🟢 Live
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ===========================
+WELCOME
+=========================== -->
+
+<section class="welcome">
+
+<div>
+
+<h2>
+
+Traffic Control Center
+
+</h2>
+
+<p>
+
+Monitor live traffic flow, congestion,
+signals, and AI recommendations
+across the city.
+
+</p>
+
+</div>
+
+<div class="ai-box">
+
+<h3>
+
+🤖 AI Traffic Assistant
+
+</h3>
+
+<p id="trafficAI">
+
+Traffic is normal across all zones.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ===========================
+TRAFFIC CARDS
+=========================== -->
+
+<section class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-car"></i>
+
+<h3>Total Vehicles</h3>
+
+<h2 id="vehicleCount">
+
+2548
+
+</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-road-circle-check"></i>
+
+<h3>Active Roads</h3>
+
+<h2>
+
+124
+
+</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-traffic-light"></i>
+
+<h3>Traffic Signals</h3>
+
+<h2>
+
+86
+
+</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+<h3>Accidents</h3>
+
+<h2>
+
+02
+
+</h2>
+
+</div>
+
+</section>
+<!-- ===========================
+TRAFFIC ZONE STATUS
+=========================== -->
+
+<section class="zone-section">
+
+<h2>🚦 Live Traffic Zones</h2>
+
+<div class="zone-grid">
+
+<div class="zone-card">
+
+<h3>North Zone</h3>
+
+<div class="level green">Low Traffic</div>
+
+<p>Average Speed : 58 km/h</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>South Zone</h3>
+
+<div class="level yellow">Moderate</div>
+
+<p>Average Speed : 42 km/h</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>East Zone</h3>
+
+<div class="level red">Heavy Traffic</div>
+
+<p>Average Speed : 18 km/h</p>
+
+</div>
+
+<div class="zone-card">
+
+<h3>West Zone</h3>
+
+<div class="level green">Smooth</div>
+
+<p>Average Speed : 62 km/h</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+TRAFFIC ANALYTICS
+=========================== -->
+
+<section class="analytics">
+
+<h2>📊 Traffic Analytics</h2>
+
+<div class="analytics-grid">
+
+<div class="chart-card">
+
+<h3>Road Utilization</h3>
+
+<div class="progress">
+
+<div class="progress-bar traffic" style="width:85%;">
+
+85%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Signal Efficiency</h3>
+
+<div class="progress">
+
+<div class="progress-bar signal" style="width:92%;">
+
+92%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Vehicle Movement</h3>
+
+<div class="progress">
+
+<div class="progress-bar vehicle" style="width:78%;">
+
+78%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Emergency Route</h3>
+
+<div class="progress">
+
+<div class="progress-bar emergency" style="width:96%;">
+
+96%
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+ACCIDENT ALERTS
+=========================== -->
+
+<section class="alerts">
+
+<h2>🚨 Accident Alerts</h2>
+
+<div class="alert-card">
+
+<h3>NH-45 Junction</h3>
+
+<p>
+
+Minor accident reported.
+Traffic police dispatched.
+
+</p>
+
+</div>
+
+<div class="alert-card">
+
+<h3>Airport Road</h3>
+
+<p>
+
+Road maintenance.
+Use alternate route.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ===========================
+AI RECOMMENDATIONS
+=========================== -->
+
+<section class="recommendation">
+
+<h2>🤖 AI Recommendations</h2>
+
+<div class="recommend-box">
+
+<ul>
+
+<li>Increase signal timing in East Zone.</li>
+
+<li>Divert heavy vehicles to Ring Road.</li>
+
+<li>Emergency lane is clear.</li>
+
+<li>Public transport recommended for City Center.</li>
+
+<li>Traffic expected to reduce after 6 PM.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ===========================
+RECENT ACTIVITY
+=========================== -->
+
+<section class="activity">
+
+<h2>📋 Recent Activity</h2>
+
+<table>
+
+<tr>
+
+<th>Time</th>
+
+<th>Location</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>09:20 AM</td>
+
+<td>North Zone</td>
+
+<td>Traffic Normal</td>
+
+</tr>
+
+<tr>
+
+<td>09:45 AM</td>
+
+<td>Airport Road</td>
+
+<td>Road Work</td>
+
+</tr>
+
+<tr>
+
+<td>10:05 AM</td>
+
+<td>East Zone</td>
+
+<td>Congestion</td>
+
+</tr>
+
+<tr>
+
+<td>10:30 AM</td>
+
+<td>Ring Road</td>
+
+<td>Traffic Cleared</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- ===========================
+FOOTER
+=========================== -->
+
+<footer>
+
+<h3>SmartCityX</h3>
+
+<p>
+
+AI Powered Smart Traffic Monitoring System
+
+</p>
+
+</footer>
+
+</div>
+
+<script src="traffic.js"></script>
+
+</body>
+
+</html>

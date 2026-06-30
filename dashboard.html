@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>SmartCityX Dashboard</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@500;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet"
+href="dashboard.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+SIDEBAR
+=========================== -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-city"></i>
+
+<h2>SmartCityX</h2>
+
+</div>
+
+<ul>
+
+<li class="active">
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="traffic.html">
+
+<i class="fa-solid fa-road"></i>
+
+Traffic
+
+</a>
+
+</li>
+
+<li>
+
+<a href="water.html">
+
+<i class="fa-solid fa-droplet"></i>
+
+Water
+
+</a>
+
+</li>
+
+<li>
+
+<a href="energy.html">
+
+<i class="fa-solid fa-bolt"></i>
+
+Energy
+
+</a>
+
+</li>
+
+<li>
+
+<a href="environment.html">
+
+<i class="fa-solid fa-leaf"></i>
+
+Environment
+
+</a>
+
+</li>
+
+<li>
+
+<a href="emergency.html">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+Emergency
+
+</a>
+
+</li>
+
+<li>
+
+<a href="citizen.html">
+
+<i class="fa-solid fa-users"></i>
+
+Citizen
+
+</a>
+
+</li>
+
+<li>
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+Home
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+<!-- ===========================
+MAIN
+=========================== -->
+
+<div class="main">
+
+<!-- Top Bar -->
+
+<div class="topbar">
+
+<h1>
+
+📊 Smart City Dashboard
+
+</h1>
+
+<div class="top-right">
+
+<div id="clock">
+
+00:00:00
+
+</div>
+
+<button id="themeBtn">
+
+🌙
+
+</button>
+
+<div class="notify">
+
+🔔
+
+<span>5</span>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Welcome -->
+
+<section class="welcome">
+
+<div>
+
+<h2>
+
+Welcome Administrator 👋
+
+</h2>
+
+<p>
+
+Monitor every department of your city
+using Artificial Intelligence.
+
+</p>
+
+</div>
+
+<div class="ai-box">
+
+<h3>
+
+🤖 AI CityBot
+
+</h3>
+
+<p id="aiMessage">
+
+All city systems are operating normally.
+
+</p>
+
+</div>
+
+</section>
+<!-- ===========================
+ANALYTICS CARDS
+=========================== -->
+
+<section class="cards">
+
+    <div class="card">
+
+        <i class="fa-solid fa-road"></i>
+
+        <h3>Traffic</h3>
+
+        <h2 id="trafficCount">1245</h2>
+
+        <p>Vehicles Today</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-droplet"></i>
+
+        <h3>Water Level</h3>
+
+        <h2 id="waterCount">89%</h2>
+
+        <p>Storage Capacity</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-bolt"></i>
+
+        <h3>Energy</h3>
+
+        <h2 id="energyCount">72%</h2>
+
+        <p>Power Consumption</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-leaf"></i>
+
+        <h3>Air Quality</h3>
+
+        <h2 id="aqiCount">42</h2>
+
+        <p>AQI (Good)</p>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+LIVE STATUS
+=========================== -->
+
+<section class="status-section">
+
+    <h2>📡 Live City Status</h2>
+
+    <div class="status-grid">
+
+        <div class="status-card">
+
+            <h3>🚦 Traffic Signals</h3>
+
+            <span class="online">ONLINE</span>
+
+        </div>
+
+        <div class="status-card">
+
+            <h3>💧 Water Supply</h3>
+
+            <span class="online">NORMAL</span>
+
+        </div>
+
+        <div class="status-card">
+
+            <h3>⚡ Electricity</h3>
+
+            <span class="online">ACTIVE</span>
+
+        </div>
+
+        <div class="status-card">
+
+            <h3>🌳 Environment</h3>
+
+            <span class="online">GOOD</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+QUICK ACCESS
+=========================== -->
+
+<section class="quick-links">
+
+    <h2>⚡ Quick Access</h2>
+
+    <div class="quick-grid">
+
+        <a href="traffic.html">
+            🚦
+            <span>Traffic</span>
+        </a>
+
+        <a href="water.html">
+            💧
+            <span>Water</span>
+        </a>
+
+        <a href="energy.html">
+            ⚡
+            <span>Energy</span>
+        </a>
+
+        <a href="environment.html">
+            🌳
+            <span>Environment</span>
+        </a>
+
+        <a href="emergency.html">
+            🚨
+            <span>Emergency</span>
+        </a>
+
+        <a href="citizen.html">
+            👥
+            <span>Citizen</span>
+        </a>
+
+    </div>
+
+</section>
+<!-- ===========================
+SMART ANALYTICS
+=========================== -->
+
+<section class="analytics">
+
+    <h2>📊 Smart City Analytics</h2>
+
+    <div class="analytics-grid">
+
+        <!-- Traffic -->
+
+        <div class="chart-card">
+
+            <h3>🚦 Traffic Flow</h3>
+
+            <div class="progress">
+
+                <div class="progress-bar traffic">
+
+                    85%
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Water -->
+
+        <div class="chart-card">
+
+            <h3>💧 Water Storage</h3>
+
+            <div class="progress">
+
+                <div class="progress-bar water">
+
+                    89%
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Energy -->
+
+        <div class="chart-card">
+
+            <h3>⚡ Renewable Energy</h3>
+
+            <div class="progress">
+
+                <div class="progress-bar energy">
+
+                    72%
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Environment -->
+
+        <div class="chart-card">
+
+            <h3>🌿 Air Quality</h3>
+
+            <div class="progress">
+
+                <div class="progress-bar environment">
+
+                    92%
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+AI RECOMMENDATIONS
+=========================== -->
+
+<section class="recommendation">
+
+    <h2>🤖 AI Recommendations</h2>
+
+    <div class="recommend-box">
+
+        <ul>
+
+            <li>🚦 Reduce traffic by changing signal timing.</li>
+
+            <li>💧 Water consumption is within safe limits.</li>
+
+            <li>⚡ Solar energy production increased by 10%.</li>
+
+            <li>🌳 Air quality remains in the Good category.</li>
+
+            <li>🚨 Emergency response time improved by 15%.</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+RECENT ACTIVITY
+=========================== -->
+
+<section class="activity">
+
+    <h2>📰 Recent Activities</h2>
+
+    <table>
+
+        <tr>
+
+            <th>Time</th>
+
+            <th>Department</th>
+
+            <th>Status</th>
+
+        </tr>
+
+        <tr>
+
+            <td>09:10 AM</td>
+
+            <td>Traffic</td>
+
+            <td>Signals Optimized</td>
+
+        </tr>
+
+        <tr>
+
+            <td>09:35 AM</td>
+
+            <td>Water</td>
+
+            <td>Tank Filled</td>
+
+        </tr>
+
+        <tr>
+
+            <td>10:00 AM</td>
+
+            <td>Energy</td>
+
+            <td>Solar Output Increased</td>
+
+        </tr>
+
+        <tr>
+
+            <td>10:20 AM</td>
+
+            <td>Environment</td>
+
+            <td>AQI Updated</td>
+
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- ===========================
+FOOTER
+=========================== -->
+
+<footer>
+
+    <h3>SmartCityX</h3>
+
+    <p>
+
+        AI Powered Smart City Monitoring Dashboard
+
+    </p>
+
+    <p>
+
+        © 2026 SmartCityX | All Rights Reserved
+
+    </p>
+
+</footer>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>
